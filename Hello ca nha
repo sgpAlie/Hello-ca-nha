@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Phạm Thảo Ngọc | Pink Academic Glow</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    cursor: url('https://cur.cursors-4u.net/symbols/sym-1/sym44.cur'), auto;
+}
+
+body{
+    margin:0;
+    font-family:"Segoe UI",Tahoma,Arial,sans-serif;
+    background:linear-gradient(135deg,#ff8fb1,#ffd6e3);
+}
+
+/* MENU */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(255,170,200,0.97);
+    padding:14px 0;
+    z-index:1000;
+    box-shadow:0 6px 18px rgba(0,0,0,0.25);
+}
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:38px;
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+nav a{
+    text-decoration:none;
+    color:#9b003f;
+    font-weight:800;
+    font-size:16px;
+}
+nav a:hover{
+    color:#ff1493;
+    text-shadow:0 0 10px white;
+}
+
+/* CONTAINER */
+.container{
+    max-width:900px;
+    margin:130px auto 70px;
+    background:rgba(255,255,255,0.95);
+    border-radius:40px;
+    padding:50px;
+    box-shadow:0 30px 55px rgba(255,20,147,0.45);
+}
+
+/* TITLE */
+h1{
+    text-align:center;
+    color:#ff1493;
+    font-size:42px;
+    letter-spacing:1px;
+    animation:sparkle 2s infinite alternate;
+}
+@keyframes sparkle{
+    from{ text-shadow:0 0 15px #ff69b4; }
+    to{ text-shadow:0 0 35px #ff1493; }
+}
+
+/* SECTION */
+h2{
+    color:#c2185b;
+    border-left:9px solid #ff69b4;
+    padding-left:16px;
+    margin-top:45px;
+    font-size:24px;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+ul li{
+    font-size:17.5px;
+    padding:9px 0;
+    color:#444;
+}
+
+.highlight{
+    font-weight:800;
+    color:#b30059;
+}
+
+/* AVATAR */
+.avatar-box{
+    display:flex;
+    justify-content:center;
+    margin:30px 0 10px;
+}
+.avatar{
+    width:190px;
+    height:190px;
+    border-radius:35px;
+    object-fit:cover;
+    box-shadow:0 18px 35px rgba(255,20,147,0.45);
+    transition:0.3s;
+}
+.avatar:hover{
+    transform:scale(1.08);
+}
+
+/* FAVORITE IMAGE */
+.favorite-img{
+    display:block;
+    margin:28px auto;
+    max-width:85%;
+    border-radius:30px;
+    box-shadow:0 18px 40px rgba(255,105,180,0.5);
+    transition:0.3s;
+}
+.favorite-img:hover{
+    transform:scale(1.04);
+}
+
+/* HELLO KITTY */
+.kitty{
+    display:block;
+    margin:25px auto;
+    width:140px;
+}
+
+/* ACHIEVEMENTS */
+.achievement li{
+    background:linear-gradient(90deg,#ffe4ec,#fff);
+    border-radius:18px;
+    padding:10px 18px;
+    margin:10px 0;
+    box-shadow:0 8px 18px rgba(255,105,180,0.25);
+}
+
+/* GOALS */
+.goal li{
+    background:linear-gradient(90deg,#fff0f6,#fff);
+    border-radius:18px;
+    padding:10px 18px;
+    margin:10px 0;
+    box-shadow:0 8px 18px rgba(255,105,180,0.22);
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    margin-top:50px;
+    color:#777;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+    <li><a href="#about">Giới thiệu</a></li>
+    <li><a href="#image">Hình ảnh</a></li>
+    <li><a href="#achieve">Thành tích</a></li>
+    <li><a href="#goal">Mục tiêu</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<h1>✨ Phạm Thảo Ngọc ✨</h1>
+
+<div class="avatar-box">
+    <img class="avatar"
+    src="https://i.postimg.cc/GmZ2qSmN/img-1-1766676551482.jpg"
+    alt="Avatar">
+</div>
+
+<img class="kitty"
+src="https://i.imgur.com/0Z8FQz5.png"
+alt="Hello Kitty">
+
+<h2 id="about">1. Giới thiệu bản thân</h2>
+<ul>
+    <li><span class="highlight">Tên:</span> Phạm Thảo Ngọc</li>
+    <li><span class="highlight">Tên ở nhà:</span> Chuột</li>
+    <li><span class="highlight">Sinh ngày:</span> 06/12/2008</li>
+    <li><span class="highlight">Quê quán:</span> Hạ Long – Quảng Ninh</li>
+    <li><span class="highlight">Lớp:</span> 12A4 – THPT Hòn Gai</li>
+    <li><span class="highlight">Facebook:</span>
+        <a href="https://www.facebook.com/SGP.Alie" target="_blank">SGP.Alie</a>
+    </li>
+</ul>
+
+<h2 id="image">2. Hình ảnh yêu thích</h2>
+<img class="favorite-img"
+src="https://i.postimg.cc/QMb2HHwT/IMG-20251225-232826.jpg"
+alt="Hình ảnh yêu thích">
+
+<h2 id="achieve">3. Thành tích đã đạt</h2>
+<ul class="achievement">
+    <li>🎓 IELTS 7.0</li>
+    <li>🥈 Giải Nhì tỉnh môn Vật lý</li>
+    <li>🏆⚽ Vô địch bóng đá nữ – THPT Hòn Gai</li>
+    <li>🧤✨ <span class="highlight">Thủ môn xuất sắc nhất</span></li>
+</ul>
+
+<h2 id="goal">4. Mục tiêu đề ra</h2>
+<ul class="goal">
+    <li>🔥 HSA 115+</li>
+    <li>🔥 THPTQG 28+</li>
+    <li>🎯 Đỗ Đại học Công nghệ – ĐHQGHN (UET)</li>
+</ul>
+
+<div class="footer">
+© 2025 | Pink Academic Glow 💗 <br>
+“Nỗ lực mỗi ngày – Thành công sẽ đến”
+</div>
+
+</div>
+
+</body>
+</html>
